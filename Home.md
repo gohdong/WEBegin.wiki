@@ -13,6 +13,8 @@
 ========
 사용할 언어는 Python3 입니다.
 
+기타링크
+======
 [고동현 깃허브](aldehf420.github.io)
 
 [권채은 깃허브](channny.github.io)
