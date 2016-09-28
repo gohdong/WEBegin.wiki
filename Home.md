@@ -23,6 +23,6 @@
 
 [권채은 깃허브](https://channny.github.io)
 
-[진하림 깃허브](https:jinhalim.github.io)
+[진하림 깃허브](https://jinhalim.github.io)
 
 [슬랙페이지](https://hu-2016-autumn.slack.com/messages/35-uss_thirtyfive/team/aldehf420/)
