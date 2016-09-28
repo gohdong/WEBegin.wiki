@@ -15,7 +15,7 @@
 
 기타링크
 ======
-[고동현 깃허브](aldehf420.github.io)
+[고동현 깃허브](https://aldehf420.github.io)
 
 [권채은 깃허브](channny.github.io)
 
