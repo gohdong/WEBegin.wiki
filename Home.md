@@ -15,11 +15,10 @@
 
 사용할언어
 ========
-사용할 언어는 Html,CSS,JS,Php,Mysql 입니다.
+사용할 언어는 Html,CSS,JS 입니다.
 *Html: 기본 웹
 *Css: 디자인
 *Js: 동작
-*Php, Mysql:서버/데이터베이스
 
 
 다이어리 기능
